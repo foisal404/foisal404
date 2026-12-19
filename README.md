@@ -6,9 +6,9 @@
 
 
 
-- 👨‍💻 All of my projects are available at [Portfolio](https://foisal-me.web.app/)
+- 👨‍💻 All of my projects are available at [Portfolio](https://foisal46.vercel.app/)
 
-- 💬 Ask me about **Full-Stack Development (React, Node.js, APIs, Databases) and Problem Solving**
+- 💬 Let's talk about **Full-Stack Development, Backend Engineering, Node.js, NestJS, PostgreSQL, LLMs, MCP, AI Agents, and Problem Solving.**
 
 - 📫 How to reach me **foisalahmmed2@gmail.com**
 
